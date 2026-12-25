@@ -1,0 +1,19 @@
+export const PRODUCT_UNITS = ['units', 'kg', 'g', 'liters', 'ml', 'packs', 'boxes'];
+
+export const BATCH_STATUSES = {
+  ACTIVE: 'ACTIVE',
+  DEPLETED: 'DEPLETED',
+  EXPIRED: 'EXPIRED',
+  QUARANTINED: 'QUARANTINED',
+  RECALLED: 'RECALLED',
+};
+
+export const MOVEMENT_TYPES = {
+  INITIAL_ADDITION: 'INITIAL_ADDITION',
+  SALE: 'SALE',
+  TRANSFER_OUT: 'TRANSFER_OUT',
+  TRANSFER_IN: 'TRANSFER_IN',
+  RETURN: 'RETURN',
+  ADJUSTMENT: 'ADJUSTMENT',
+  DISPOSAL: 'DISPOSAL',
+};

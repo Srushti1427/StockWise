@@ -1,0 +1,147 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  html,
+  body {
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: #F8FAF8;
+    color: #202820;
+    @apply font-sans antialiased;
+  }
+}
+
+/* Subtle custom scrollbar for tables and sidebar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C7D6CC;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9BB0A3;
+}
+
+/* Restraint-first, GPU-friendly landing animations (transform & opacity only) */
+@keyframes swFadeUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes swFadeDown {
+  from {
+    opacity: 0;
+    transform: translate3d(0, -12px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes swScaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes swFloatGentle {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -6px, 0);
+  }
+}
+
+@keyframes swHeartBurst {
+  0% {
+    opacity: 0.95;
+    transform: translate3d(0, 0, 0) scale(0.6);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--tx, 0px), var(--ty, -28px), 0) scale(1.1);
+  }
+}
+
+.sw-anim-fade-up {
+  animation: swFadeUp 560ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.sw-anim-fade-down {
+  animation: swFadeDown 480ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.sw-anim-scale-in {
+  animation: swScaleIn 620ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (min-width: 768px) {
+  .sw-anim-float-slow {
+    animation: swFloatGentle 6s ease-in-out 700ms infinite;
+  }
+
+  .sw-anim-float-card-1 {
+    animation: swFloatGentle 5.4s ease-in-out 800ms infinite;
+  }
+
+  .sw-anim-float-card-2 {
+    animation: swFloatGentle 6.2s ease-in-out 1100ms infinite;
+  }
+
+  .sw-anim-float-card-3 {
+    animation: swFloatGentle 5.8s ease-in-out 1400ms infinite;
+  }
+}
+
+.sw-heart-particle {
+  animation: swHeartBurst 650ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .sw-anim-fade-up,
+  .sw-anim-fade-down,
+  .sw-anim-scale-in,
+  .sw-anim-float-slow,
+  .sw-anim-float-card-1,
+  .sw-anim-float-card-2,
+  .sw-anim-float-card-3,
+  .sw-heart-particle {
+    animation: none !important;
+    transition: none !important;
+  }
+}
