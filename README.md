@@ -20,7 +20,7 @@ StockWise is a full-stack MERN (MongoDB, Express.js, React, Node.js) web applica
 - [I. API Documentation](#i-api-documentation)
 - [J. Testing Commands](#j-testing-commands)
 - [K. Common Errors and Troubleshooting](#k-common-errors-and-troubleshooting)
-- [L. Screenshots and Demo](#l-screenshots-and-demo)
+- [L. Application Screenshots](#l-application-screenshots)
 - [M. Security and Configuration Notes](#m-security-and-configuration-notes)
 - [N. AI Development Experience – Code0](#n-ai-development-experience-code0)
 - [O. Future Improvements](#o-future-improvements)
@@ -438,18 +438,58 @@ Base URL: `http://localhost:5000/api` (Authentication uses HTTP-only JWT cookies
 
 ---
 
-## L. Screenshots and Demo
+## L. Application Screenshots
 
-No screenshot files are currently committed in the repository. Add screenshots under a `docs/screenshots/` folder and link them here:
+### Landing Page & Authentication
 
-- `[Landing Page]` — Public StockWise hero & Living Shelf / features overview
-- `[Login & Registration]` — Role selection and sign-in flow
-- `[Business Dashboard]` — KPI cards, inventory health, and expiry alerts
-- `[Inventory & Batches]` — `SW-XXXXXX` product catalog and FEFO batch table
-- `[Expiry-Risk Analysis]` — `HIGH` / `MEDIUM` / `LOW` risk table and recommendations
-- `[POS Billing & Invoice]` — Counter cart, payment summary, and `₹` receipt modal
-- `[Surplus Marketplace & Transfers]` — Listing browser and dual-confirmation transfer tracker
-- `[Admin Console]` — Platform overview charts and user/inventory monitoring
+#### Landing Page
+![StockWise Landing Page](screenshots/Landing_page.png)
+
+#### Login
+![StockWise Login Page](screenshots/Login.png)
+
+#### Register
+![StockWise Registration Page](screenshots/Register.png)
+
+### Admin Dashboard
+
+#### Admin Platform Overview
+![StockWise Admin Dashboard](screenshots/Admin_Dashboard.png)
+
+### Business Manager Dashboard & Inventory
+
+#### Business Manager Dashboard
+![StockWise Business Manager Dashboard](screenshots/BM_Dashboard.png)
+
+#### Inventory & Stock Management
+![StockWise Business Manager Stock Management](screenshots/Business_Manager_Stock.png)
+
+#### Notifications
+![StockWise Business Manager Notifications](screenshots/BM_Notification.png)
+
+### Sales & Billing
+
+#### Record Sale (FEFO)
+![StockWise Record Sale Interface](screenshots/BM_Sell.png)
+
+#### Point of Sale (POS) Billing
+![StockWise POS Product Billing](screenshots/Product%20Billing.png)
+
+#### Customer Bill & Receipt
+![StockWise Printable Bill Receipt](screenshots/Bill_receipt.png)
+
+### Marketplace & Recommendations
+
+#### Surplus Marketplace
+![StockWise Surplus Marketplace](screenshots/Marketplace.png)
+
+#### Expiry-Risk Recommendations
+![StockWise Expiry-Risk Recommendations](screenshots/Recommendations.png)
+
+### Recovery Organizations
+
+#### Recovery Organization View
+![StockWise Recovery Organizations](screenshots/Recovery_Organizations.png)
 
 ---
 
@@ -469,8 +509,7 @@ No screenshot files are currently committed in the repository. Add screenshots u
 - **Codebase Analysis:** `Used Code0` to analyze the existing MERN architecture, understand frontend-backend integration, and identify areas requiring improvement.
 - **Bug Identification:** `Used Code0` to identify potential frontend and backend issues, troubleshoot API integration problems, and improve error handling.
 - **Responsive Design:** `Used Code0` to improve mobile, tablet, and desktop responsiveness across key application pages.
-
-- **Code0** was used as an AI-assisted development tool throughout **StockWise** to support code analysis, UI development, debugging, responsive design improvements, and backend logic review."
+- **Code0** was used as an AI-assisted development tool throughout **StockWise** to support code analysis, UI development, debugging, responsive design improvements, and backend logic review.
   
 ---
   
