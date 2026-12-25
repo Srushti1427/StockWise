@@ -22,9 +22,8 @@ StockWise is a full-stack MERN (MongoDB, Express.js, React, Node.js) web applica
 - [K. Common Errors and Troubleshooting](#k-common-errors-and-troubleshooting)
 - [L. Screenshots and Demo](#l-screenshots-and-demo)
 - [M. Security and Configuration Notes](#m-security-and-configuration-notes)
-- [N. AI-Assisted Development](#n-ai-assisted-development)
-- [O. Future Improvements](#o-future-improvements)
-- [P. Author and Project Information](#p-author-and-project-information)
+- [N. Future Improvements](#o-future-improvements)
+- [O. Author and Project Information](#p-author-and-project-information)
 
 ---
 
@@ -461,16 +460,9 @@ No screenshot files are currently committed in the repository. Add screenshots u
 - **Business Isolation:** All inventory, batch, sales, POS, and notification queries scope strictly to `req.user._id` (or `seller`/`requester` participation on transfers).
 - **CSV Sanitization:** `csvExport.js` prefixes cells starting with `=`, `+`, `-`, `@`, `\t`, or `\r` with `'` to prevent spreadsheet formula injection.
 - **Evaluator Notice:** Always use your own test MongoDB Atlas cluster and freshly generated `JWT_SECRET`; never commit `.env` files.
-
 ---
 
-## N. AI-Assisted Development
-
-This project was developed with assistance from **Antigravity** for architecture planning, full-stack MERN implementation, responsive Tailwind UI refinements, multilingual (`en`/`hi`/`mr`) integration, code auditing, bug fixing, automated test authoring, and documentation drafting.
-
----
-
-## O. Future Improvements
+## N. Future Improvements
 
 *Planned enhancements not yet implemented:*
 - Dedicated Admin UI tab for public feedback moderation (`/admin/feedback`) complementing the existing `ADMIN`-protected backend moderation APIs.
@@ -480,7 +472,7 @@ This project was developed with assistance from **Antigravity** for architecture
 
 ---
 
-## P. Author and Project Information
+## O. Author and Project Information
 
 - **Project:** StockWise — Intelligent Inventory Loss Prevention & Surplus Redistribution Platform
 - **Author:** `<Srushti K. Shivanwar>`
