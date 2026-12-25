@@ -22,8 +22,9 @@ StockWise is a full-stack MERN (MongoDB, Express.js, React, Node.js) web applica
 - [K. Common Errors and Troubleshooting](#k-common-errors-and-troubleshooting)
 - [L. Screenshots and Demo](#l-screenshots-and-demo)
 - [M. Security and Configuration Notes](#m-security-and-configuration-notes)
-- [N. Future Improvements](#o-future-improvements)
-- [O. Author and Project Information](#p-author-and-project-information)
+- [N. AI Development Experience – Code0](#n-ai-development-experience-code0)
+- [O. Future Improvements](#o-future-improvements)
+- [P. Author and Project Information](#p-author-and-project-information)
 
 ---
 
@@ -460,9 +461,20 @@ No screenshot files are currently committed in the repository. Add screenshots u
 - **Business Isolation:** All inventory, batch, sales, POS, and notification queries scope strictly to `req.user._id` (or `seller`/`requester` participation on transfers).
 - **CSV Sanitization:** `csvExport.js` prefixes cells starting with `=`, `+`, `-`, `@`, `\t`, or `\r` with `'` to prevent spreadsheet formula injection.
 - **Evaluator Notice:** Always use your own test MongoDB Atlas cluster and freshly generated `JWT_SECRET`; never commit `.env` files.
+  
 ---
 
-## N. Future Improvements
+## N. AI Development Experience - Code0
+
+- **Codebase Analysis:** `Used Code0` to analyze the existing MERN architecture, understand frontend-backend integration, and identify areas requiring improvement.
+- **Bug Identification:** `Used Code0` to identify potential frontend and backend issues, troubleshoot API integration problems, and improve error handling.
+- **Responsive Design:** `Used Code0` to improve mobile, tablet, and desktop responsiveness across key application pages.
+
+- **Code0** was used as an AI-assisted development tool throughout **StockWise** to support code analysis, UI development, debugging, responsive design improvements, and backend logic review."
+  
+---
+  
+## O. Future Improvements
 
 *Planned enhancements not yet implemented:*
 - Dedicated Admin UI tab for public feedback moderation (`/admin/feedback`) complementing the existing `ADMIN`-protected backend moderation APIs.
@@ -472,7 +484,7 @@ No screenshot files are currently committed in the repository. Add screenshots u
 
 ---
 
-## O. Author and Project Information
+## P. Author and Project Information
 
 - **Project:** StockWise — Intelligent Inventory Loss Prevention & Surplus Redistribution Platform
 - **Author:** `<Srushti K. Shivanwar>`
